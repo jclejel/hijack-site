@@ -1,0 +1,49 @@
+---
+title: "Zero Trust in 2026: Beyond the Buzzword"
+excerpt: "Zero Trust has been diluted by marketing to the point of meaninglessness. Here's what an actual mature Zero Trust architecture looks like — and the hard implementation decisions it requires."
+date: "2026-02-28"
+category: "analysis"
+tags: ["zero trust", "architecture", "identity", "network security"]
+featured: true
+---
+
+Zero Trust is one of the most overloaded terms in enterprise security. Every vendor selling a VPN replacement has rebranded as "Zero Trust." Every identity platform claims to "enable Zero Trust." It's become noise.
+
+Let's cut through it.
+
+## What Zero Trust Actually Means
+
+The core principle is simple: **never trust, always verify**. No implicit trust based on network location. No "inside the firewall = safe." Every access request — whether from an employee, a service account, or an API call — is treated as hostile until it proves otherwise.
+
+That sounds obvious. But the implementation implications are significant.
+
+## The Five Pillars That Actually Matter
+
+### 1. Identity as the New Perimeter
+
+Every request must be authenticated against a strong identity store with continuous validation. This means:
+- MFA on everything, no exceptions
+- Short-lived credentials and tokens
+- Continuous re-verification (not just at login)
+
+### 2. Device Health as a Gate
+
+Access decisions must factor in device posture. A compromised device with valid credentials is still a threat vector.
+
+### 3. Least-Privilege Access
+
+Users and services should have exactly the permissions they need — nothing more. This requires a complete audit of existing permissions and ongoing enforcement.
+
+### 4. Microsegmentation
+
+Lateral movement is the attacker's best friend. Segmenting your network so that a compromised endpoint can't reach your Crown Jewels is non-negotiable.
+
+### 5. Continuous Monitoring and Analytics
+
+Zero Trust is not a product you buy. It's a state you maintain, and that requires constant telemetry from every layer of the stack.
+
+## The Hard Part
+
+The hard part isn't the technology — it's the organizational change. Zero Trust demands that security teams have a complete inventory of every user, device, and service in the environment. Most organizations don't. That gap is where implementations fail.
+
+Start with identity. Get the inventory right. Everything else follows.

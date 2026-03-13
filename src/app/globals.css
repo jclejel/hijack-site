@@ -3,25 +3,75 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-nav: #b2b8bb;
+  --color-bg-primary: #ffffff;
+  --color-footer-bg: #0a0a0a;
+  --color-text-primary: #0f0f0f;
+  --color-text-secondary: #4a4f52;
+  --color-text-inverse: #f5f5f5;
+  --color-accent-cyber: #00d4ff;
+  --color-accent-ai: #7c3aed;
+  --color-accent-alert: #ff3b3b;
+  --color-border: #e5e7eb;
+  --color-surface: #f9fafb;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-white text-[#0f0f0f];
+    font-family: var(--font-inter), sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-syne), sans-serif;
   }
 }
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-}
-
 @layer utilities {
+  .section-x {
+    @apply px-6 md:px-12 lg:px-24;
+  }
+
+  .section-y {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+
   .text-balance {
     text-wrap: balance;
+  }
+
+  .gradient-overlay {
+    background: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.15) 0%,
+      rgba(0, 0, 0, 0.55) 60%,
+      rgba(0, 0, 0, 0.82) 100%
+    );
+  }
+
+  .nav-link-underline {
+    position: relative;
+  }
+
+  .nav-link-underline::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    height: 2px;
+    width: 0;
+    background-color: #0f0f0f;
+    transition: width 0.25s ease;
+  }
+
+  .nav-link-underline:hover::after,
+  .nav-link-underline.active::after {
+    width: 100%;
   }
 }

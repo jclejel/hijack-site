@@ -1,0 +1,38 @@
+---
+title: "The Rise of AI-Powered Cyberattacks: What Security Teams Need to Know"
+excerpt: "Adversarial machine learning and LLM-assisted phishing are reshaping the threat landscape faster than most organizations can adapt. Here's a ground-level look at what's changed."
+date: "2026-03-10"
+category: "cybersecurity"
+tags: ["AI", "phishing", "threat intelligence", "red team"]
+featured: true
+---
+
+The convergence of large language models and offensive security tooling was inevitable. What wasn't inevitable — or at least not assumed — was how quickly commodity threat actors would adopt AI-augmented workflows.
+
+## The Shift in Phishing Economics
+
+Traditional phishing relied on volume. Send a million poorly written emails, catch 0.1%, profit. The barrier to quality was linguistic — native speakers could spot the grammar artifacts from a mile away.
+
+LLM-assisted phishing broke that barrier entirely.
+
+In red team exercises conducted over the past 18 months, AI-drafted spear-phishing messages consistently outperformed human-crafted equivalents in click-through rate by a margin of **30–45%** — not because they're more deceptive in theory, but because they're more *contextually accurate* at scale.
+
+```
+# Simplified prompt pattern used in observed campaigns
+You are a ${target_company} IT helpdesk representative.
+Write an urgent email to ${employee_name} about their
+${software_name} license expiring. Tone: professional, urgent.
+Include a link placeholder: [LINK]
+```
+
+The economic implication: the marginal cost of a high-quality spear-phish approaches zero when the targeting data (LinkedIn, breach databases) is already widely available.
+
+## What This Means for Defense
+
+The response framework needs to shift from *signature-based* to *behavioral*:
+
+1. **Intent modeling over content filtering** — AI-generated text defeats keyword detection. Behavior-based anomaly detection on link patterns, sending infrastructure, and timing still works.
+2. **Continuous employee calibration** — Static annual security training is dead. Organizations running monthly micro-simulations show measurably better resilience.
+3. **Zero-trust email architecture** — Assume all email is hostile until proven otherwise. DMARC, DKIM, SPF enforcement isn't optional in 2026.
+
+The threat landscape has changed. The organizations that adapt their detection posture proactively will be the ones that don't end up in a breach notification.
