@@ -37,9 +37,9 @@ export async function POST(req: NextRequest) {
           <div style="font-family:sans-serif;max-width:600px;margin:0 auto;">
             <h2 style="margin-bottom:16px;">New contact form submission</h2>
             <table style="width:100%;border-collapse:collapse;">
-              <tr><td style="padding:8px 0;color:#4a4f52;font-size:14px;">Name</td><td style="padding:8px 0;font-size:14px;">${name}</td></tr>
-              <tr><td style="padding:8px 0;color:#4a4f52;font-size:14px;">Email</td><td style="padding:8px 0;font-size:14px;"><a href="mailto:${email}">${email}</a></td></tr>
-              <tr><td style="padding:8px 0;color:#4a4f52;font-size:14px;">Subject</td><td style="padding:8px 0;font-size:14px;">${subject}</td></tr>
+              <tr><td style="padding:8px 0;color:#6b5c52;font-size:14px;">Name</td><td style="padding:8px 0;font-size:14px;">${name}</td></tr>
+              <tr><td style="padding:8px 0;color:#6b5c52;font-size:14px;">Email</td><td style="padding:8px 0;font-size:14px;"><a href="mailto:${email}">${email}</a></td></tr>
+              <tr><td style="padding:8px 0;color:#6b5c52;font-size:14px;">Subject</td><td style="padding:8px 0;font-size:14px;">${subject}</td></tr>
             </table>
             <hr style="margin:16px 0;border:none;border-top:1px solid #e5e7eb;" />
             <p style="font-size:14px;line-height:1.6;white-space:pre-wrap;">${message}</p>

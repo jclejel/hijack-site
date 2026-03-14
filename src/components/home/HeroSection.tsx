@@ -21,17 +21,16 @@ export function HeroSection() {
       <video
         ref={videoRef}
         className="absolute inset-0 w-full h-full object-cover"
-        src="/assets/video/hero.mp4"
         autoPlay
         muted
         loop
         playsInline
         preload="metadata"
         aria-hidden="true"
-      />
+      >
+        <source src="/assets/video/hero-final.mp4" type="video/mp4" />
+      </video>
 
-      {/* Gradient Overlay */}
-      <div className="absolute inset-0 gradient-overlay" />
 
       {/* Content */}
       <div className="relative z-10 h-full flex flex-col justify-end section-x pb-16 md:pb-24 max-w-screen-2xl mx-auto">

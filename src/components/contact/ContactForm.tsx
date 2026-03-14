@@ -7,7 +7,7 @@ import { z } from 'zod'
 import { CheckCircle } from 'lucide-react'
 import { Input } from '@/components/ui/Input'
 import { Textarea } from '@/components/ui/Textarea'
-import { Button } from '@/components/ui/Button'
+import { Button } from '@/components/ui/button'
 import type { ContactFormPayload } from '@/types/api'
 
 const schema = z.object({
@@ -62,8 +62,8 @@ export function ContactForm() {
         <div className="p-3 bg-accent-cyber/10 rounded-full">
           <CheckCircle size={32} className="text-accent-cyber" />
         </div>
-        <h3 className="font-display font-bold text-2xl text-[#0f0f0f]">Message received.</h3>
-        <p className="text-[#4a4f52] max-w-sm">
+        <h3 className="font-display font-bold text-2xl text-[#1c1410]">Message received.</h3>
+        <p className="text-[#6b5c52] max-w-sm">
           Thank you for reaching out. I&apos;ll get back to you as soon as possible.
         </p>
       </div>
@@ -91,12 +91,12 @@ export function ContactForm() {
       </div>
 
       <div className="space-y-1.5">
-        <label htmlFor="subject" className="block text-sm font-semibold text-[#0f0f0f]">
+        <label htmlFor="subject" className="block text-sm font-semibold text-[#1c1410]">
           Subject
         </label>
         <select
           id="subject"
-          className="w-full px-4 py-3 text-base bg-surface border border-border rounded-sm text-[#0f0f0f] focus:outline-none focus:ring-2 focus:ring-[#0f0f0f] focus:ring-offset-1 focus:bg-white hover:border-[#b2b8bb] transition-colors"
+          className="w-full px-4 py-3 text-base bg-surface border border-border rounded-sm text-[#1c1410] focus:outline-none focus:ring-2 focus:ring-[#1c1410] focus:ring-offset-1 focus:bg-white hover:border-[#b2b8bb] transition-colors"
           defaultValue=""
           {...register('subject')}
         >

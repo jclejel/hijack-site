@@ -1,4 +1,4 @@
-import { HeroSection } from '@/components/home/HeroSection'
+import { Hero as AnimatedHero } from '@/components/ui/animated-hero'
 import { BriefIntro } from '@/components/home/BriefIntro'
 import { FeaturedPosts } from '@/components/home/FeaturedPosts'
 import { NewsTeaser } from '@/components/home/NewsTeaser'
@@ -12,7 +12,7 @@ export default function HomePage() {
 
   return (
     <>
-      <HeroSection />
+      <AnimatedHero />
       <BriefIntro />
       <FeaturedPosts posts={recentPosts} />
       <NewsTeaser items={newsItems} />

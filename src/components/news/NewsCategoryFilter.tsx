@@ -44,8 +44,8 @@ export function NewsCategoryFilter({ items }: Props) {
             className={cn(
               'px-4 py-2 text-sm font-semibold rounded-sm transition-all border',
               active === tab.value
-                ? 'bg-[#0f0f0f] text-white border-[#0f0f0f]'
-                : 'bg-white text-[#4a4f52] border-border hover:border-[#0f0f0f] hover:text-[#0f0f0f]'
+                ? 'bg-[#1c1410] text-white border-[#1c1410]'
+                : 'bg-white text-[#6b5c52] border-border hover:border-[#1c1410] hover:text-[#1c1410]'
             )}
           >
             {tab.label}
@@ -55,7 +55,7 @@ export function NewsCategoryFilter({ items }: Props) {
 
       {/* News List */}
       {filtered.length === 0 ? (
-        <div className="py-16 text-center text-[#4a4f52]">
+        <div className="py-16 text-center text-[#6b5c52]">
           No news items in this category yet.
         </div>
       ) : (
@@ -66,27 +66,27 @@ export function NewsCategoryFilter({ items }: Props) {
                 {/* Meta */}
                 <div className="flex md:flex-col items-center md:items-start gap-3 md:gap-1.5 flex-shrink-0 md:w-40">
                   <Badge variant={categoryVariant[item.category]}>{item.category}</Badge>
-                  <span className="text-xs text-[#4a4f52]">{formatDate(item.date)}</span>
+                  <span className="text-xs text-[#6b5c52]">{formatDate(item.date)}</span>
                 </div>
 
                 {/* Content */}
                 <div className="flex-1 min-w-0">
-                  <h3 className="font-display font-semibold text-[#0f0f0f] leading-snug mb-2 group-hover:text-accent-cyber transition-colors">
+                  <h3 className="font-display font-semibold text-[#1c1410] leading-snug mb-2 group-hover:text-accent-cyber transition-colors">
                     {item.headline}
                   </h3>
-                  <p className="text-sm text-[#4a4f52] leading-relaxed">{item.summary}</p>
+                  <p className="text-sm text-[#6b5c52] leading-relaxed">{item.summary}</p>
                 </div>
 
                 {/* Source */}
                 <div className="flex items-center gap-3 flex-shrink-0">
-                  <span className="text-xs font-medium text-[#4a4f52] hidden md:block">
+                  <span className="text-xs font-medium text-[#6b5c52] hidden md:block">
                     {item.source}
                   </span>
                   <a
                     href={item.sourceUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-[#0f0f0f] border border-border rounded-sm hover:border-[#0f0f0f] hover:bg-surface transition-colors"
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-[#1c1410] border border-border rounded-sm hover:border-[#1c1410] hover:bg-surface transition-colors"
                     aria-label={`Read source at ${item.source}`}
                   >
                     Source <ExternalLink size={12} />

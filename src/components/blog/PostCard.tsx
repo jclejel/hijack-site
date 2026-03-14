@@ -1,15 +1,13 @@
 import Link from 'next/link'
-import { ArrowRight } from 'lucide-react'
-import { Card } from '@/components/ui/Card'
-import { Badge } from '@/components/ui/Badge'
+import Image from 'next/image'
 import type { BlogPost } from '@/lib/content'
 import { formatDate } from '@/lib/utils'
 
-const categoryVariant: Record<BlogPost['category'], 'cyber' | 'ai' | 'neutral'> = {
-  cybersecurity: 'cyber',
-  ai: 'ai',
-  opinion: 'neutral',
-  analysis: 'neutral',
+const categoryImages: Record<string, string> = {
+  cybersecurity: '/assets/images/blog/cybersecurity-default.jpg',
+  ai: '/assets/images/blog/ai-default.jpg',
+  opinion: '/assets/images/blog/opinion-default.jpg',
+  analysis: '/assets/images/blog/analysis-default.jpg',
 }
 
 type Props = {
@@ -17,27 +15,46 @@ type Props = {
 }
 
 export function PostCard({ post }: Props) {
+  const imageUrl = post.coverImage || categoryImages[post.category] || categoryImages.analysis
+
   return (
     <Link href={`/blog/${post.slug}`} className="group block">
-      <Card hover className="h-full flex flex-col p-6 md:p-8">
-        <div className="flex items-center gap-3 mb-4">
-          <Badge variant={categoryVariant[post.category]}>{post.category}</Badge>
-          <span className="text-xs text-[#4a4f52]">{post.readingTime}</span>
+      <article className="flex flex-col h-full">
+        {/* Cover Image */}
+        <div className="relative w-full aspect-[16/10] rounded-lg overflow-hidden mb-4 bg-surface">
+          {imageUrl ? (
+            <Image
+              src={imageUrl}
+              alt={post.title}
+              fill
+              className="object-cover transition-transform duration-500 group-hover:scale-105"
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+            />
+          ) : (
+            <div className="absolute inset-0 flex items-center justify-center bg-surface">
+              <span className="text-4xl font-display font-bold text-[#1c1410]/10">H</span>
+            </div>
+          )}
         </div>
-        <h3 className="font-display font-bold text-lg text-[#0f0f0f] leading-snug mb-3 group-hover:text-accent-cyber transition-colors">
+
+        {/* Date */}
+        <span className="text-xs font-semibold tracking-[0.1em] uppercase text-accent-cyber mb-2">
+          {formatDate(post.date)}
+        </span>
+
+        {/* Title */}
+        <h3 className="font-display font-bold text-lg md:text-xl text-[#1c1410] leading-snug mb-3 group-hover:text-accent-cyber transition-colors">
           {post.title}
         </h3>
-        <p className="text-sm text-[#4a4f52] leading-relaxed flex-1 mb-6">
-          {post.excerpt}
-        </p>
-        <div className="flex items-center justify-between mt-auto">
-          <span className="text-xs text-[#4a4f52]">{formatDate(post.date)}</span>
-          <ArrowRight
-            size={16}
-            className="text-[#4a4f52] group-hover:text-accent-cyber group-hover:translate-x-1 transition-all"
-          />
+
+        {/* Author Row */}
+        <div className="flex items-center gap-2 mt-auto pt-3">
+          <div className="w-7 h-7 rounded-full bg-[#1c1410] flex items-center justify-center">
+            <span className="text-xs font-bold text-white">HS</span>
+          </div>
+          <span className="text-sm text-[#6b5c52]">Hijack Security</span>
         </div>
-      </Card>
+      </article>
     </Link>
   )
 }

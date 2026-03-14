@@ -24,16 +24,16 @@ export function FeaturedPosts({ posts }: Props) {
       <div className="section-x max-w-screen-2xl mx-auto">
         <div className="flex items-end justify-between mb-12">
           <div>
-            <p className="text-xs font-semibold tracking-[0.2em] uppercase text-[#4a4f52] mb-2">
+            <p className="text-xs font-semibold tracking-[0.2em] uppercase text-[#6b5c52] mb-2">
               Latest Insights
             </p>
-            <h2 className="font-display font-bold text-[clamp(1.5rem,3vw,2.5rem)] text-[#0f0f0f]">
+            <h2 className="font-display font-bold text-[clamp(1.5rem,3vw,2.5rem)] text-[#1c1410]">
               Featured Posts
             </h2>
           </div>
           <Link
             href="/blog"
-            className="hidden md:inline-flex items-center gap-2 text-sm font-semibold text-[#0f0f0f] hover:gap-3 transition-all"
+            className="hidden md:inline-flex items-center gap-2 text-sm font-semibold text-[#1c1410] hover:gap-3 transition-all"
           >
             View all <ArrowRight size={16} />
           </Link>
@@ -45,19 +45,19 @@ export function FeaturedPosts({ posts }: Props) {
               <Card hover className="h-full flex flex-col p-6 md:p-8">
                 <div className="flex items-center gap-3 mb-4">
                   <Badge variant={categoryVariant[post.category]}>{post.category}</Badge>
-                  <span className="text-xs text-[#4a4f52]">{post.readingTime}</span>
+                  <span className="text-xs text-[#6b5c52]">{post.readingTime}</span>
                 </div>
-                <h3 className="font-display font-bold text-lg text-[#0f0f0f] leading-snug mb-3 group-hover:text-accent-cyber transition-colors">
+                <h3 className="font-display font-bold text-lg text-[#1c1410] leading-snug mb-3 group-hover:text-accent-cyber transition-colors">
                   {post.title}
                 </h3>
-                <p className="text-sm text-[#4a4f52] leading-relaxed flex-1 mb-6">
+                <p className="text-sm text-[#6b5c52] leading-relaxed flex-1 mb-6">
                   {post.excerpt}
                 </p>
                 <div className="flex items-center justify-between mt-auto">
-                  <span className="text-xs text-[#4a4f52]">{formatDate(post.date)}</span>
+                  <span className="text-xs text-[#6b5c52]">{formatDate(post.date)}</span>
                   <ArrowRight
                     size={16}
-                    className="text-[#4a4f52] group-hover:text-accent-cyber group-hover:translate-x-1 transition-all"
+                    className="text-[#6b5c52] group-hover:text-accent-cyber group-hover:translate-x-1 transition-all"
                   />
                 </div>
               </Card>
@@ -68,7 +68,7 @@ export function FeaturedPosts({ posts }: Props) {
         <div className="mt-8 text-center md:hidden">
           <Link
             href="/blog"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-[#0f0f0f]"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-[#1c1410]"
           >
             View all posts <ArrowRight size={16} />
           </Link>

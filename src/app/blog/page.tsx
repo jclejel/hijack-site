@@ -3,7 +3,7 @@ import { PostCard } from '@/components/blog/PostCard'
 import { buildMetadata } from '@/lib/metadata'
 
 export const metadata = buildMetadata({
-  title: 'Blog',
+  title: 'Insights',
   description: 'In-depth analysis and perspectives on cybersecurity, AI, and emerging technology.',
   path: '/blog',
 })
@@ -14,29 +14,26 @@ export default function BlogPage() {
   return (
     <div className="section-y">
       <div className="section-x max-w-screen-2xl mx-auto">
-        {/* Header */}
-        <div className="mb-12 md:mb-16">
-          <p className="text-xs font-semibold tracking-[0.2em] uppercase text-[#4a4f52] mb-3">
-            Writing
-          </p>
-          <h1 className="font-display font-extrabold text-[clamp(2rem,5vw,4rem)] text-[#0f0f0f]">
-            Blog
+        {/* Hero Header — Viracis style */}
+        <div className="py-12 md:py-20 border-b border-border mb-12">
+          <h1 className="font-display font-extrabold text-[clamp(2.5rem,6vw,5rem)] text-[#1c1410] leading-[1.1]">
+            Insights
           </h1>
-          <p className="mt-4 text-lg text-[#4a4f52] max-w-xl">
-            Technical depth, security intelligence, and clear thinking on the technologies reshaping risk.
+          <p className="mt-5 text-lg md:text-xl text-[#6b5c52] max-w-2xl leading-relaxed">
+            Research, analysis, and expert perspectives from the Hijack Security team.
           </p>
         </div>
 
-        {/* Post Grid */}
+        {/* 3-Column Post Grid */}
         {posts.length > 0 ? (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {posts.map((post) => (
               <PostCard key={post.slug} post={post} />
             ))}
           </div>
         ) : (
           <div className="py-24 text-center">
-            <p className="text-[#4a4f52]">Posts coming soon.</p>
+            <p className="text-[#6b5c52]">Posts coming soon.</p>
           </div>
         )}
       </div>

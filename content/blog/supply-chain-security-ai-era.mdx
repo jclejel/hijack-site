@@ -1,0 +1,36 @@
+---
+title: "Supply Chain Security in the AI Era: From SolarWinds to Model Poisoning"
+excerpt: "Software supply chain attacks have expanded from code dependencies to AI model supply chains. Understanding the new attack surface is essential for any organization deploying AI."
+date: "2026-02-20"
+category: "analysis"
+tags: ["supply chain", "model poisoning", "dependencies", "SBOM"]
+featured: false
+---
+
+The SolarWinds attack in 2020 was a wake-up call for software supply chain security. Six years later, the attack surface has expanded dramatically with the addition of AI model supply chains — pre-trained models, fine-tuning datasets, and inference APIs that most organizations consume without meaningful verification.
+
+## The AI Model Supply Chain
+
+When your organization downloads a pre-trained model from Hugging Face, uses a fine-tuning service, or calls a third-party inference API, you're extending your supply chain in ways that traditional software composition analysis doesn't cover.
+
+The risks include:
+
+- **Model poisoning** — Backdoors embedded during training that activate on specific inputs
+- **Dataset contamination** — Training data that introduces biases or vulnerabilities
+- **Model serialization attacks** — Malicious code embedded in model files (pickle deserialization, ONNX exploits)
+- **Inference API manipulation** — Third-party APIs that log, modify, or exfiltrate your data
+
+## Lessons from Software Supply Chain Security
+
+The principles that emerged from SolarWinds and Log4j apply directly:
+
+1. **Know your dependencies** — Maintain a Machine Learning Bill of Materials (ML-BOM) that tracks every model, dataset, and API in your pipeline
+2. **Verify integrity** — Hash and sign model artifacts. Compare checksums before deployment.
+3. **Isolate execution** — Run inference in sandboxed environments with minimal network access
+4. **Monitor for drift** — Sudden changes in model behavior may indicate compromise
+
+## Practical Steps
+
+Start with visibility. Most organizations cannot answer the question: "How many pre-trained models are running in production, and where did they come from?"
+
+Build your ML-BOM. Enforce signing and verification. And treat AI dependencies with the same rigor you'd apply to any critical software component — because that's exactly what they are.

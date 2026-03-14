@@ -1,0 +1,40 @@
+---
+title: "Quantum Computing and Cybersecurity: A Realistic Timeline and Preparation Guide"
+excerpt: "Quantum computing will eventually break current encryption standards. The question isn't if — it's when, and whether your organization will be ready. Here's what the timeline actually looks like."
+date: "2026-01-20"
+category: "analysis"
+tags: ["quantum computing", "post-quantum cryptography", "encryption", "NIST"]
+featured: false
+---
+
+The cryptographically relevant quantum computer — one capable of breaking RSA-2048 and similar public-key systems — doesn't exist yet. But the threat it represents requires action today, not when it arrives.
+
+## The Realistic Timeline
+
+Let's separate hype from evidence:
+
+- **Current state (2026)**: The largest quantum computers have ~1,100 qubits. Breaking RSA-2048 would require roughly 4,000 stable, error-corrected logical qubits — which translates to millions of physical qubits with current error rates.
+- **Credible estimates**: Most serious researchers place cryptographically relevant quantum computing at **2032–2040**.
+- **The "harvest now, decrypt later" threat**: Adversaries are already collecting encrypted data today with the intention of decrypting it once quantum capability exists. Any data with a secrecy requirement beyond 2035 is potentially at risk *right now*.
+
+## NIST Post-Quantum Standards
+
+NIST finalized its first set of post-quantum cryptographic standards in 2024:
+
+- **ML-KEM** (formerly CRYSTALS-Kyber) for key encapsulation
+- **ML-DSA** (formerly CRYSTALS-Dilithium) for digital signatures
+- **SLH-DSA** (formerly SPHINCS+) for stateless hash-based signatures
+
+These algorithms are designed to resist both classical and quantum attacks while running on current hardware.
+
+## What to Do Now
+
+The migration to post-quantum cryptography is a multi-year effort. Start now:
+
+1. **Cryptographic inventory** — Catalog every system that uses public-key cryptography. Most organizations are surprised by the scope.
+2. **Data classification** — Identify data with long-term confidentiality requirements (>10 years)
+3. **Hybrid deployment** — Begin deploying hybrid schemes that combine classical and post-quantum algorithms. This provides immediate protection without abandoning tested cryptography.
+4. **Vendor engagement** — Pressure your technology vendors on their post-quantum roadmaps
+5. **Key management modernization** — Use this transition as an opportunity to modernize key management practices
+
+The organizations that start their quantum readiness journey now will have a smooth transition. Those that wait until it's urgent will face an impossible timeline.

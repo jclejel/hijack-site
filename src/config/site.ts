@@ -1,5 +1,5 @@
 export const siteConfig = {
-  name: 'Hijack',
+  name: 'Hijack Security LLC',
   tagline: 'Cybersecurity & AI Intelligence',
   description:
     'In-depth analysis, news, and perspectives on cybersecurity, artificial intelligence, and the technologies shaping our digital future.',

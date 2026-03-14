@@ -9,28 +9,28 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        nav: '#b2b8bb',
-        footer: '#0a0a0a',
+        nav: '#c4b9ae',
+        footer: '#1a1410',
         accent: {
-          cyber: '#00d4ff',
-          ai: '#7c3aed',
-          alert: '#ff3b3b',
+          cyber: '#f0a86e',
+          ai: '#8b5cf6',
+          alert: '#e53e3e',
         },
-        surface: '#f9fafb',
-        border: '#e5e7eb',
+        surface: '#f5ede4',
+        border: '#e8ddd4',
       },
       fontFamily: {
-        display: ['var(--font-syne)', 'sans-serif'],
-        body: ['var(--font-inter)', 'sans-serif'],
+        display: ['var(--font-dm-serif)', 'Georgia', 'serif'],
+        body: ['var(--font-dm-sans)', 'sans-serif'],
         mono: ['var(--font-jetbrains)', 'monospace'],
       },
       typography: {
         DEFAULT: {
           css: {
-            '--tw-prose-body': '#0f0f0f',
-            '--tw-prose-headings': '#0f0f0f',
-            '--tw-prose-links': '#00d4ff',
-            '--tw-prose-code': '#7c3aed',
+            '--tw-prose-body': '#1c1410',
+            '--tw-prose-headings': '#1c1410',
+            '--tw-prose-links': '#e8820c',
+            '--tw-prose-code': '#8b5cf6',
             maxWidth: 'none',
             a: {
               textDecoration: 'none',

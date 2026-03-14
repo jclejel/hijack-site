@@ -1,0 +1,41 @@
+---
+title: "The Cloud Misconfiguration Epidemic: Why Most Breaches Start with a Simple Oversight"
+excerpt: "Over 65% of cloud security incidents trace back to misconfigurations. Despite billions spent on security tooling, the most common attack vector remains a settings page."
+date: "2026-02-10"
+category: "analysis"
+tags: ["cloud security", "misconfiguration", "AWS", "Azure", "CSPM"]
+featured: false
+---
+
+Gartner predicted that through 2025, 99% of cloud security failures would be the customer's fault. They were right. And the trend is accelerating as cloud architectures grow more complex.
+
+## The Most Common Misconfigurations
+
+These aren't exotic vulnerabilities. They're the digital equivalent of leaving the front door open:
+
+1. **Overly permissive IAM policies** — "Admin access for everyone" because it's easier than designing proper role hierarchies
+2. **Public storage buckets** — S3 buckets, Azure Blob containers, and GCS buckets exposed to the internet
+3. **Disabled logging** — CloudTrail, Azure Monitor, or GCP Audit Logs turned off to reduce costs
+4. **Default security group rules** — Allowing all inbound traffic on all ports
+5. **Unencrypted data at rest** — Sensitive data stored without encryption because it "seemed like it would be encrypted by default"
+
+## Why It Keeps Happening
+
+The root cause isn't negligence — it's complexity:
+
+- A typical enterprise AWS account has over **5,000 IAM policies**
+- Azure subscriptions average **2,300 resource configurations** that affect security posture
+- Engineers make an average of **40 configuration changes per day** across cloud environments
+
+At that scale, manual review is impossible. Human attention doesn't scale linearly with infrastructure complexity.
+
+## The Solution Stack
+
+Effective cloud security requires automation at every layer:
+
+- **Infrastructure as Code (IaC) scanning** — Catch misconfigurations before deployment with tools like Checkov, tfsec, or Bridgecrew
+- **Cloud Security Posture Management (CSPM)** — Continuous monitoring of live configurations against security baselines
+- **Policy as Code** — Define security requirements programmatically and enforce them through CI/CD pipelines
+- **Drift detection** — Alert on any configuration change that deviates from the approved baseline
+
+The goal isn't perfection — it's reducing the window of exposure from weeks to minutes.

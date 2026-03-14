@@ -7,11 +7,11 @@ type BadgeProps = {
 }
 
 const variants = {
-  cyber: 'bg-accent-cyber/10 text-cyan-700 border border-accent-cyber/20',
+  cyber: 'bg-accent-cyber/10 text-orange-700 border border-accent-cyber/20',
   ai: 'bg-accent-ai/10 text-purple-700 border border-accent-ai/20',
   alert: 'bg-accent-alert/10 text-red-700 border border-accent-alert/20',
-  neutral: 'bg-surface text-[#4a4f52] border border-border',
-  outline: 'bg-transparent text-[#0f0f0f] border border-[#0f0f0f]',
+  neutral: 'bg-surface text-[#6b5c52] border border-border',
+  outline: 'bg-transparent text-[#1c1410] border border-[#1c1410]',
 }
 
 export function Badge({ children, variant = 'neutral', className }: BadgeProps) {

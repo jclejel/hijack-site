@@ -1,0 +1,45 @@
+---
+title: "Operationalizing Threat Intelligence: Moving Beyond IOC Feeds"
+excerpt: "Most organizations consume threat intelligence. Very few operationalize it. The difference between having IOC feeds and actually using intelligence to drive decisions is the gap that determines security outcomes."
+date: "2026-02-05"
+category: "cybersecurity"
+tags: ["threat intelligence", "IOC", "CTI", "MITRE ATT&CK"]
+featured: false
+---
+
+Threat intelligence has a measurement problem. Organizations subscribe to feeds, deploy platforms, and hire analysts — but when asked "How has threat intelligence changed a security decision this quarter?", most can't point to a specific example.
+
+## The IOC Trap
+
+Indicators of Compromise — IP addresses, file hashes, domain names — are the most widely consumed form of threat intelligence. They're also the least useful in isolation.
+
+The problem:
+- IOCs have a **half-life of hours**. By the time an IP is blocklisted, the attacker has moved on.
+- Volume overwhelms value. A typical enterprise ingests **millions of IOCs daily** with no way to prioritize.
+- Without context, an IOC is just a data point. *Why* is this IP malicious? What campaign is it associated with? What does it tell us about attacker intent?
+
+## The Intelligence Hierarchy
+
+Effective threat intelligence operates at three levels:
+
+### Tactical (IOCs)
+What to block. Short shelf life, high volume, lowest strategic value.
+
+### Operational (TTPs)
+How attackers operate. Maps to MITRE ATT&CK framework. Informs detection engineering and hunting hypotheses.
+
+### Strategic
+Why attackers target your sector. Informs risk assessment, budget allocation, and board-level decision making.
+
+Most organizations invest 90% of their CTI budget at the tactical level. The highest value is at the operational and strategic levels.
+
+## Making Intelligence Actionable
+
+The transition from consumption to operationalization requires:
+
+1. **Define intelligence requirements** — What decisions need to be informed? Start there, not with available data.
+2. **Map to detection** — Every piece of intelligence should connect to a detection rule, a hunting hypothesis, or a risk assessment update.
+3. **Measure impact** — Track how intelligence prevented or accelerated the detection of real incidents.
+4. **Close the loop** — Feed incident findings back into intelligence requirements to improve future relevance.
+
+Intelligence that doesn't change behavior is just noise with a marketing budget.

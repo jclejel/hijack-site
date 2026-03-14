@@ -6,7 +6,7 @@ export type NavItem = {
 
 export const navItems: NavItem[] = [
   { label: 'About', href: '/about' },
-  { label: 'Blog', href: '/blog' },
-  { label: 'News', href: '/news' },
+  { label: 'Insights', href: '/blog' },
+  { label: 'Work', href: '/work' },
   { label: 'Get in Touch', href: '/get-in-touch', variant: 'cta' },
 ]

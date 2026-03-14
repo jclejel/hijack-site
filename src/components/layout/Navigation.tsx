@@ -34,56 +34,66 @@ export function Navigation() {
         )}
       >
         <div className="h-full section-x flex items-center justify-between max-w-screen-2xl mx-auto">
-          {/* Logo */}
-          <Link href="/" className="flex items-center flex-shrink-0">
-            <Image
-              src="/assets/images/logo.png"
-              alt="Hijack"
-              width={160}
-              height={48}
-              className={cn(
-                'object-contain transition-all duration-300',
-                scrolled ? 'h-9' : 'h-11'
-              )}
-              style={{ width: 'auto' }}
-              priority
-            />
-          </Link>
+          {/* Left: Logo */}
+          <div className="flex-1 flex items-center justify-start">
+            <Link href="/" className="flex items-center flex-shrink-0">
+              <Image
+                src="/assets/images/logo.png"
+                alt="Hijack"
+                width={160}
+                height={48}
+                className={cn(
+                  'object-contain transition-all duration-300',
+                  scrolled ? 'h-11' : 'h-14'
+                )}
+                style={{ width: 'auto' }}
+                priority
+              />
+            </Link>
+          </div>
 
-          {/* Desktop Nav */}
-          <nav className="hidden lg:flex items-center gap-8">
-            {navItems.map((item) =>
-              item.variant === 'cta' ? (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  className="inline-flex items-center justify-center px-5 py-2 bg-[#0f0f0f] text-white text-sm font-semibold tracking-wide rounded-sm hover:bg-[#2a2a2a] transition-colors duration-200"
-                >
-                  {item.label}
-                </Link>
-              ) : (
+          {/* Center: Desktop Nav (Links only) */}
+          <nav className="hidden lg:flex items-center gap-8 px-4">
+            {navItems
+              .filter((item) => item.variant !== 'cta')
+              .map((item) => (
                 <Link
                   key={item.href}
                   href={item.href}
                   className={cn(
-                    'nav-link-underline text-sm font-medium tracking-wide text-[#0f0f0f] transition-opacity',
+                    'nav-link-underline text-[14px] font-medium tracking-[0.02em] uppercase text-[#1c1410] transition-opacity',
                     pathname === item.href ? 'active opacity-100' : 'opacity-80 hover:opacity-100'
                   )}
                 >
                   {item.label}
                 </Link>
-              )
-            )}
+              ))}
           </nav>
 
-          {/* Mobile Hamburger */}
-          <button
-            className="lg:hidden p-2 rounded-sm text-[#0f0f0f] hover:bg-black/10 transition-colors"
-            onClick={() => setMobileOpen((v) => !v)}
-            aria-label="Toggle navigation"
-          >
-            {mobileOpen ? <X size={24} /> : <Menu size={24} />}
-          </button>
+          {/* Right: CTA & Mobile Hamburger */}
+          <div className="flex-1 flex items-center justify-end gap-8">
+            <div className="hidden lg:flex items-center">
+              {navItems
+                .filter((item) => item.variant === 'cta')
+                .map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className="inline-flex items-center justify-center px-6 py-3 bg-[#1c1410] text-white text-[14px] font-medium tracking-[0.02em] uppercase rounded-sm hover:bg-[#2d2018] transition-colors duration-200"
+                  >
+                    {item.label}
+                  </Link>
+                ))}
+            </div>
+
+            <button
+              className="lg:hidden p-2 rounded-sm text-[#1c1410] hover:bg-black/10 transition-colors"
+              onClick={() => setMobileOpen((v) => !v)}
+              aria-label="Toggle navigation"
+            >
+              {mobileOpen ? <X size={24} /> : <Menu size={24} />}
+            </button>
+          </div>
         </div>
       </header>
 
@@ -103,7 +113,7 @@ export function Navigation() {
                   key={item.href}
                   href={item.href}
                   className={cn(
-                    'py-4 text-2xl font-display font-bold border-b border-border text-[#0f0f0f] transition-colors hover:text-[#4a4f52]',
+                    'py-4 text-2xl font-display font-bold border-b border-border text-[#1c1410] transition-colors hover:text-[#6b5c52]',
                     item.variant === 'cta' && 'text-accent-cyber'
                   )}
                 >

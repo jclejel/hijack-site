@@ -15,13 +15,13 @@ export default function GetInTouchPage() {
       <div className="section-x max-w-screen-2xl mx-auto">
         {/* Header */}
         <div className="mb-12 md:mb-16">
-          <p className="text-xs font-semibold tracking-[0.2em] uppercase text-[#4a4f52] mb-3">
+          <p className="text-xs font-semibold tracking-[0.2em] uppercase text-[#6b5c52] mb-3">
             Contact
           </p>
-          <h1 className="font-display font-extrabold text-[clamp(2rem,5vw,4rem)] text-[#0f0f0f]">
+          <h1 className="font-display font-extrabold text-[clamp(2rem,5vw,4rem)] text-[#1c1410]">
             Get in Touch
           </h1>
-          <p className="mt-4 text-lg text-[#4a4f52] max-w-xl">
+          <p className="mt-4 text-lg text-[#6b5c52] max-w-xl">
             Collaboration, press inquiries, consulting, or just want to share something interesting — reach out.
           </p>
         </div>
@@ -34,14 +34,14 @@ export default function GetInTouchPage() {
                 href={`mailto:hello@hijack.dev`}
                 className="flex items-start gap-4 group"
               >
-                <div className="p-2.5 bg-surface border border-border rounded-sm group-hover:border-[#0f0f0f] transition-colors">
-                  <Mail size={18} className="text-[#4a4f52]" />
+                <div className="p-2.5 bg-surface border border-border rounded-sm group-hover:border-[#1c1410] transition-colors">
+                  <Mail size={18} className="text-[#6b5c52]" />
                 </div>
                 <div>
-                  <p className="text-xs font-semibold tracking-[0.15em] uppercase text-[#4a4f52] mb-0.5">
+                  <p className="text-xs font-semibold tracking-[0.15em] uppercase text-[#6b5c52] mb-0.5">
                     Email
                   </p>
-                  <p className="text-sm text-[#0f0f0f] font-medium group-hover:text-accent-cyber transition-colors">
+                  <p className="text-sm text-[#1c1410] font-medium group-hover:text-accent-cyber transition-colors">
                     hello@hijack.dev
                   </p>
                 </div>
@@ -53,14 +53,14 @@ export default function GetInTouchPage() {
                 rel="noopener noreferrer"
                 className="flex items-start gap-4 group"
               >
-                <div className="p-2.5 bg-surface border border-border rounded-sm group-hover:border-[#0f0f0f] transition-colors">
-                  <Twitter size={18} className="text-[#4a4f52]" />
+                <div className="p-2.5 bg-surface border border-border rounded-sm group-hover:border-[#1c1410] transition-colors">
+                  <Twitter size={18} className="text-[#6b5c52]" />
                 </div>
                 <div>
-                  <p className="text-xs font-semibold tracking-[0.15em] uppercase text-[#4a4f52] mb-0.5">
+                  <p className="text-xs font-semibold tracking-[0.15em] uppercase text-[#6b5c52] mb-0.5">
                     Twitter / X
                   </p>
-                  <p className="text-sm text-[#0f0f0f] font-medium group-hover:text-accent-cyber transition-colors">
+                  <p className="text-sm text-[#1c1410] font-medium group-hover:text-accent-cyber transition-colors">
                     {siteConfig.author.handle}
                   </p>
                 </div>
@@ -68,13 +68,13 @@ export default function GetInTouchPage() {
 
               <div className="flex items-start gap-4">
                 <div className="p-2.5 bg-surface border border-border rounded-sm">
-                  <MapPin size={18} className="text-[#4a4f52]" />
+                  <MapPin size={18} className="text-[#6b5c52]" />
                 </div>
                 <div>
-                  <p className="text-xs font-semibold tracking-[0.15em] uppercase text-[#4a4f52] mb-0.5">
+                  <p className="text-xs font-semibold tracking-[0.15em] uppercase text-[#6b5c52] mb-0.5">
                     Location
                   </p>
-                  <p className="text-sm text-[#0f0f0f] font-medium">Remote · Worldwide</p>
+                  <p className="text-sm text-[#1c1410] font-medium">Remote · Worldwide</p>
                 </div>
               </div>
             </div>
@@ -82,8 +82,8 @@ export default function GetInTouchPage() {
             <div className="h-px bg-border" />
 
             <div>
-              <p className="text-sm font-semibold text-[#0f0f0f] mb-2">Response time</p>
-              <p className="text-sm text-[#4a4f52] leading-relaxed">
+              <p className="text-sm font-semibold text-[#1c1410] mb-2">Response time</p>
+              <p className="text-sm text-[#6b5c52] leading-relaxed">
                 I typically respond within 24–48 hours on business days.
               </p>
             </div>
